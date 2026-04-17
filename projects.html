@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Ideas — TechProjectHub</title>
+  <meta name="description" content="Browse final year project ideas across AI, ML, Deep Learning and Web Development." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .card-top.blue   { background: linear-gradient(135deg,#0a1628,#0d2a4a); }
+    .card-top.green  { background: linear-gradient(135deg,#0a2010,#0d3a1c); }
+    .card-top.purple { background: linear-gradient(135deg,#180a28,#2d0a4a); }
+    .card-top.teal   { background: linear-gradient(135deg,#001818,#003030); }
+    .card-top.red    { background: linear-gradient(135deg,#200a08,#3a0d0a); }
+    .card-top.amber  { background: linear-gradient(135deg,#201200,#3a2200); }
+    .card-top.indigo { background: linear-gradient(135deg,#080a20,#141a40); }
+    .card-top.emerald{ background: linear-gradient(135deg,#001a10,#00301c); }
+  </style>
+</head>
+<body>
+
+<div id="loader"><div class="loader-ring"></div></div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Tech<span>Project</span>Hub</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <span class="section-label">Our Portfolio</span>
+  <h1>Project <span style="color:var(--cyan)">Ideas</span></h1>
+  <p>Explore our curated collection of final year project ideas across AI, Machine Learning, and Web Development. Click any card to enquire.</p>
+</section>
+
+<!-- Filter + Grid -->
+<section class="section">
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="ai">AI / Deep Learning</button>
+    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+    <button class="filter-btn" data-filter="web">Web Development</button>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- 1 Pneumonia Detection -->
+    <div class="project-card reveal reveal-delay-1" data-category="ai">
+      <div class="card-top blue">
+        🫁
+        <div class="tech-badge badge-ai">AI · Deep Learning</div>
+      </div>
+      <div class="card-body">
+        <h3>Pneumonia Detection using Deep Learning</h3>
+        <p>A CNN-based system that analyzes chest X-ray images to automatically detect pneumonia with high accuracy, assisting radiologists in early diagnosis.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">TensorFlow</span>
+          <span class="tech-tag">CNN</span>
+          <span class="tech-tag">OpenCV</span>
+          <span class="tech-tag">Flask</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 2 Smart Attendance -->
+    <div class="project-card reveal reveal-delay-2" data-category="ai">
+      <div class="card-top green">
+        📸
+        <div class="tech-badge badge-ai">AI · Face Recognition</div>
+      </div>
+      <div class="card-body">
+        <h3>Smart Attendance System</h3>
+        <p>An automated face-recognition attendance system that identifies students using a webcam and records attendance directly into an Excel sheet or database.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">face_recognition</span>
+          <span class="tech-tag">OpenCV</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">SQLite</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 3 Plant Disease -->
+    <div class="project-card reveal reveal-delay-3" data-category="ml">
+      <div class="card-top teal">
+        🌿
+        <div class="tech-badge badge-ml">ML · Image Classification</div>
+      </div>
+      <div class="card-body">
+        <h3>Plant Disease Detection</h3>
+        <p>A mobile-friendly web app that uses a trained ML model to classify leaf images and identify plant diseases, helping farmers take timely action.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Keras</span>
+          <span class="tech-tag">ResNet50</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">PlantVillage</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 4 Gym Website -->
+    <div class="project-card reveal reveal-delay-4" data-category="web">
+      <div class="card-top purple">
+        💪
+        <div class="tech-badge badge-web">Web Development</div>
+      </div>
+      <div class="card-body">
+        <h3>Gym Management Website</h3>
+        <p>A complete gym website with trainer profiles, membership plans, class schedules, online registration, and an admin dashboard for managing members.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">MySQL</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 5 Sentiment Analysis -->
+    <div class="project-card reveal reveal-delay-1" data-category="ml">
+      <div class="card-top amber">
+        💬
+        <div class="tech-badge badge-ml">ML · NLP</div>
+      </div>
+      <div class="card-body">
+        <h3>Sentiment Analysis System</h3>
+        <p>A Natural Language Processing system that analyzes product reviews and social media comments to classify sentiments as positive, negative, or neutral.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">NLTK</span>
+          <span class="tech-tag">scikit-learn</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">BERT</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 6 E-Commerce -->
+    <div class="project-card reveal reveal-delay-2" data-category="web">
+      <div class="card-top indigo">
+        🛒
+        <div class="tech-badge badge-web">Web Development</div>
+      </div>
+      <div class="card-body">
+        <h3>E-Commerce Store</h3>
+        <p>A full-stack online store with product listings, cart, user authentication, payment gateway integration, and an admin panel for inventory management.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML/CSS/JS</span>
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">Razorpay API</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 7 Fraud Detection -->
+    <div class="project-card reveal reveal-delay-3" data-category="ml">
+      <div class="card-top red">
+        🔍
+        <div class="tech-badge badge-ml">ML · Analytics</div>
+      </div>
+      <div class="card-body">
+        <h3>Credit Card Fraud Detection</h3>
+        <p>A machine learning pipeline that detects fraudulent transactions in real time using anomaly detection and ensemble classification models.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">scikit-learn</span>
+          <span class="tech-tag">XGBoost</span>
+          <span class="tech-tag">Pandas</span>
+          <span class="tech-tag">Streamlit</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- 8 Crop Prediction -->
+    <div class="project-card reveal reveal-delay-4" data-category="ml">
+      <div class="card-top emerald">
+        🌾
+        <div class="tech-badge badge-ml">ML · Prediction</div>
+      </div>
+      <div class="card-body">
+        <h3>Crop Yield Prediction</h3>
+        <p>An agricultural ML model that predicts suitable crops and expected yield based on soil parameters, weather data, and historical farming records.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Random Forest</span>
+          <span class="tech-tag">Pandas</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">Matplotlib</span>
+        </div>
+        <a href="contact.html" class="card-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-strip reveal">
+  <h2>Don't See Your Project Idea?</h2>
+  <p>We can build virtually any project. Just describe your idea and we'll make it a reality.</p>
+  <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-lightbulb"></i> Discuss Your Idea</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Tech<span>Project</span>Hub</div>
+      <p>Empowering students and businesses with innovative technology solutions and professional web experiences.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/tech_projectshub/" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/917305282713" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:techprojectshub4@gmail.com" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:techprojectshub4@gmail.com">techprojectshub4@gmail.com</a></li>
+        <li><a href="tel:+917305282713">+91 73052 82713</a></li>
+        <li><a href="https://www.instagram.com/tech_projectshub/" target="_blank">@tech_projectshub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 TechProjectHub. Made with <span>♥</span> for students & businesses.</p>
+    <p>All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/917305282713" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

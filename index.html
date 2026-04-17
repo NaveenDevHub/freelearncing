@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechProjectHub — Turning Ideas into Real Projects</title>
+  <meta name="description" content="TechProjectHub offers final year projects, business websites, and advertisement websites for students and small businesses." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* Page-specific hero stats */
+    .stats-row {
+      display: flex; gap: 2.5rem; flex-wrap: wrap;
+      margin-top: 3.5rem; padding-top: 3rem;
+      border-top: 1px solid var(--border);
+    }
+    .stat-item {}
+    .stat-num {
+      font-family: var(--font-h);
+      font-size: 2.2rem; font-weight: 800;
+      color: var(--cyan);
+    }
+    .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem; }
+
+    /* Testimonial / feature strip */
+    .marquee-strip {
+      background: var(--navy2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 0;
+      overflow: hidden;
+    }
+    .marquee-inner {
+      display: flex; gap: 3rem;
+      white-space: nowrap;
+      animation: marquee 22s linear infinite;
+    }
+    .marquee-inner span {
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .marquee-inner span i { color: var(--cyan); }
+    @keyframes marquee {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader"><div class="loader-ring"></div></div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Tech<span>Project</span>Hub</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+  </ul>
+  <div class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fa-solid fa-bolt"></i> Freelance Tech Studio</div>
+    <h1>Tech<span class="accent">Project</span><br><span class="accent2">Hub</span></h1>
+    <p>Turning Ideas into Real Projects — empowering students and businesses with cutting-edge tech solutions.</p>
+    <div class="hero-btns">
+      <a href="projects.html" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+      <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+    </div>
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-num"><span data-target="50" data-suffix="+">0+</span></div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num"><span data-target="100" data-suffix="%">0%</span></div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num"><span data-target="3" data-suffix=" yrs">0 yrs</span></div>
+        <div class="stat-label">Experience</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating cards -->
+  <div class="hero-floater">
+    <div class="floater-card">
+      <div class="num">50+</div>
+      <p>Projects Done</p>
+    </div>
+    <div class="floater-card">
+      <div class="num">AI</div>
+      <p>ML · Web · DL</p>
+    </div>
+    <div class="floater-card">
+      <div class="num"><i class="fa-brands fa-python" style="font-size:1.5rem;color:var(--cyan)"></i></div>
+      <p>Python / React</p>
+    </div>
+    <div class="floater-card">
+      <div class="num">24h</div>
+      <p>Quick Support</p>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-strip">
+  <div class="marquee-inner" id="marqueeInner">
+    <span><i class="fa-solid fa-check-circle"></i> Final Year Projects</span>
+    <span><i class="fa-solid fa-check-circle"></i> Business Websites</span>
+    <span><i class="fa-solid fa-check-circle"></i> Deep Learning Solutions</span>
+    <span><i class="fa-solid fa-check-circle"></i> UI/UX Design</span>
+    <span><i class="fa-solid fa-check-circle"></i> Project Guidance</span>
+    <span><i class="fa-solid fa-check-circle"></i> Advertisement Websites</span>
+    <span><i class="fa-solid fa-check-circle"></i> Smart Attendance Systems</span>
+    <!-- duplicate for seamless loop -->
+    <span><i class="fa-solid fa-check-circle"></i> Final Year Projects</span>
+    <span><i class="fa-solid fa-check-circle"></i> Business Websites</span>
+    <span><i class="fa-solid fa-check-circle"></i> Deep Learning Solutions</span>
+    <span><i class="fa-solid fa-check-circle"></i> UI/UX Design</span>
+    <span><i class="fa-solid fa-check-circle"></i> Project Guidance</span>
+    <span><i class="fa-solid fa-check-circle"></i> Advertisement Websites</span>
+    <span><i class="fa-solid fa-check-circle"></i> Smart Attendance Systems</span>
+  </div>
+</div>
+
+<!-- Services -->
+<section class="section" id="services">
+  <div class="section-head text-center reveal">
+    <span class="section-label">What We Offer</span>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">We deliver end-to-end tech solutions crafted for students and growing businesses.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <h3>Final Year Project Development</h3>
+      <p>Complete project development with documentation, source code, PPT, and demo — covering AI, ML, Web, and more.</p>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+      <h3>Business Website Design</h3>
+      <p>Modern, responsive, and SEO-friendly websites tailored for small businesses, startups, and professionals.</p>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+      <h3>UI/UX Design</h3>
+      <p>Clean and engaging user interfaces that ensure visitors stay longer and convert into real customers.</p>
+    </div>
+    <div class="service-card reveal reveal-delay-4">
+      <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+      <h3>Project Guidance</h3>
+      <p>Step-by-step mentorship and consultation for students who need direction on their technical projects.</p>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+      <h3>Advertisement Websites</h3>
+      <p>High-impact promotional websites and landing pages designed to boost your brand visibility and reach.</p>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+      <h3>AI & ML Solutions</h3>
+      <p>Custom deep learning models, face recognition systems, and predictive analytics for real-world applications.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section why-bg" id="why">
+  <div class="section-head text-center reveal">
+    <span class="section-label">Why Us</span>
+    <h2 class="section-title">Why Choose TechProjectHub?</h2>
+    <p class="section-sub">We combine technical expertise with a client-first approach.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item reveal reveal-delay-1">
+      <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
+      <h3>Fast Delivery</h3>
+      <p>We respect your deadlines and consistently deliver quality projects on time, every time.</p>
+    </div>
+    <div class="why-item reveal reveal-delay-2">
+      <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <h3>Quality Assured</h3>
+      <p>Every project undergoes rigorous testing and review before handover to ensure it meets high standards.</p>
+    </div>
+    <div class="why-item reveal reveal-delay-3">
+      <div class="why-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+      <h3>Affordable Pricing</h3>
+      <p>Student-friendly pricing without compromising on quality — transparent quotes with no hidden charges.</p>
+    </div>
+    <div class="why-item reveal reveal-delay-4">
+      <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+      <h3>24/7 Support</h3>
+      <p>We stay by your side from project kick-off to final submission — always available when you need us.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-strip reveal">
+  <h2>Ready to Build Something Amazing?</h2>
+  <p>Let's bring your project idea to life. Reach out today and let's get started.</p>
+  <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Start Your Project</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Tech<span>Project</span>Hub</div>
+      <p>Empowering students and businesses with innovative technology solutions and professional web experiences.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/tech_projectshub/" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/917305282713" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:techprojectshub4@gmail.com" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:techprojectshub4@gmail.com">techprojectshub4@gmail.com</a></li>
+        <li><a href="tel:+917305282713">+91 73052 82713</a></li>
+        <li><a href="https://www.instagram.com/tech_projectshub/" target="_blank">@tech_projectshub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 TechProjectHub. Made with <span>♥</span> for students & businesses.</p>
+    <p>All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/917305282713" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

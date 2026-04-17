@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — TechProjectHub</title>
+  <meta name="description" content="Get in touch with TechProjectHub for projects, websites, and tech solutions." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div id="loader"><div class="loader-ring"></div></div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Tech<span>Project</span>Hub</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <span class="section-label">Reach Out</span>
+  <h1>Contact <span style="color:var(--cyan)">Us</span></h1>
+  <p>Have a project in mind? Drop us a message and we'll get back to you within 24 hours.</p>
+</section>
+
+<!-- Contact Section -->
+<section class="section">
+  <div class="contact-grid">
+
+    <!-- Info Side -->
+    <div class="contact-info reveal">
+      <h2>Let's Talk About Your Project</h2>
+      <p>We're here to listen, plan, and build. Whether you're a student with a final year project deadline or a business owner ready to go online — we've got you covered.</p>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value"><a href="mailto:techprojectshub4@gmail.com">techprojectshub4@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+        <div>
+          <div class="info-label">Phone / WhatsApp</div>
+          <div class="info-value"><a href="tel:+917305282713">+91 73052 82713</a></div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-brands fa-instagram"></i></div>
+        <div>
+          <div class="info-label">Instagram</div>
+          <div class="info-value"><a href="https://www.instagram.com/tech_projectshub/" target="_blank">@tech_projectshub</a></div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+        <div>
+          <div class="info-label">Response Time</div>
+          <div class="info-value">Within 24 hours</div>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="https://www.instagram.com/tech_projectshub/" target="_blank" class="social-btn" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/917305282713" target="_blank" class="social-btn" title="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="mailto:techprojectshub4@gmail.com" class="social-btn" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+917305282713" class="social-btn" title="Call">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+
+      <!-- Quick Stats -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem;">
+        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;text-align:center;">
+          <div style="font-family:var(--font-h);font-size:1.8rem;font-weight:800;color:var(--cyan);">50+</div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-top:0.2rem;">Projects Delivered</div>
+        </div>
+        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;text-align:center;">
+          <div style="font-family:var(--font-h);font-size:1.8rem;font-weight:800;color:var(--orange);">24h</div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-top:0.2rem;">Reply Guaranteed</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="reveal">
+      <div class="contact-form">
+        <h3><i class="fa-solid fa-paper-plane" style="color:var(--cyan);margin-right:0.5rem;"></i>Send Us a Message</h3>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Naveen Kumar" />
+              <div class="form-error">Please enter a valid name.</div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <div class="form-error">Please enter a valid email.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" />
+              <div class="form-error">Enter a valid 10-digit number.</div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a service</option>
+                <option>Final Year Project Development</option>
+                <option>Business Website Design</option>
+                <option>Advertisement Website</option>
+                <option>UI/UX Design</option>
+                <option>Project Guidance</option>
+                <option>AI / ML Solution</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" placeholder="Describe your project idea or requirement in detail..."></textarea>
+            <div class="form-error">Message must be at least 10 characters.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+
+        <!-- Success State -->
+        <div id="formSuccess" class="form-success">
+          <i class="fa-solid fa-circle-check"></i>
+          <h4>Message Sent Successfully!</h4>
+          <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+          <a href="https://wa.me/917305282713" target="_blank" class="btn btn-outline" style="margin-top:1.5rem;display:inline-flex;">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Map / Location Banner -->
+<section class="section why-bg" style="padding:60px 5%;">
+  <div class="text-center reveal">
+    <span class="section-label">Reach Us</span>
+    <h2 class="section-title">We're Available Online</h2>
+    <p class="section-sub" style="margin:0 auto 2rem;">Based in Tamil Nadu, India — serving clients pan-India and globally through remote collaboration.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="https://wa.me/917305282713" target="_blank" class="btn btn-primary">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+      </a>
+      <a href="mailto:techprojectshub4@gmail.com" class="btn btn-outline">
+        <i class="fa-solid fa-envelope"></i> Email Us
+      </a>
+      <a href="https://www.instagram.com/tech_projectshub/" target="_blank" class="btn btn-outline">
+        <i class="fa-brands fa-instagram"></i> DM on Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Tech<span>Project</span>Hub</div>
+      <p>Empowering students and businesses with innovative technology solutions and professional web experiences.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/tech_projectshub/" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/917305282713" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:techprojectshub4@gmail.com" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:techprojectshub4@gmail.com">techprojectshub4@gmail.com</a></li>
+        <li><a href="tel:+917305282713">+91 73052 82713</a></li>
+        <li><a href="https://www.instagram.com/tech_projectshub/" target="_blank">@tech_projectshub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 TechProjectHub. Made with <span>♥</span> for students & businesses.</p>
+    <p>All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/917305282713" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
